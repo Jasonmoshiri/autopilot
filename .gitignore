@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+runs/
+*_files/
+report*.html
+policy.json
+rollout.md
+rollout.html
+plan.json
+support-desk.csv
+!samples/support-desk.csv

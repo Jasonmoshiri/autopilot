@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autopilot"
+version = "0.1.0"
+description = "Before an AI acts alone: how much it can handle, how often it will be wrong, with a statistical promise, a rollout report and a monitor."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Jason Moshiri" }]
+keywords = ["human-in-the-loop", "selective-prediction", "conformal-prediction", "learn-then-test", "llm-evaluation", "automation", "rollout", "monitoring"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = []
+
+[project.scripts]
+autopilot = "autopilot.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Jasonmoshiri/autopilot"
+
+[tool.setuptools.packages.find]
+where = ["src"]
